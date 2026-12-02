@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module EFZ | IT-Praktika</title>
+  <meta name="description" content="Alle Module der Ausbildung Informatiker/in EFZ Applikationsentwicklung nach Lehrjahr.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="module">
+  <div id="header"></div>
+
+  <main id="main">
+    <section class="seitenkopf">
+      <div class="container">
+        <div class="seitenkopf-box" data-kugeln="kopf">
+          <span class="kicker">Modulbaukasten ICT-Berufsbildung</span>
+          <h1>Module EFZ</h1>
+          <p>Informatiker/in EFZ, Fachrichtung Applikationsentwicklung. So sehen Sie, was Ihr Praktikant bereits gelernt hat.</p>
+          <div class="seitenkopf-zahlen"><span>40 Module</span><span>28 Pflicht</span><span>12 Wahlpflicht</span><span>4 Lehrjahre</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-box" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+          <div>
+            <label class="filter-titel" for="jahr-filter">Lehrjahr</label>
+            <select id="jahr-filter">
+              <option value="Alle">Alle Lehrjahre</option>
+              <option value="1">1. Lehrjahr</option>
+              <option value="2">2. Lehrjahr</option>
+              <option value="3">3. Lehrjahr</option>
+              <option value="4">4. Lehrjahr</option>
+            </select>
+          </div>
+          <div>
+            <label class="filter-titel" for="typ-filter">Art</label>
+            <select id="typ-filter">
+              <option value="Alle">Pflicht und Wahlpflicht</option>
+              <option value="Pflicht">Nur Pflicht</option>
+              <option value="Wahlpflicht">Nur Wahlpflicht</option>
+            </select>
+          </div>
+          <div>
+            <label class="filter-titel" for="bereich-filter">Bereich</label>
+            <select id="bereich-filter"></select>
+          </div>
+        </div>
+        <div id="modul-liste"></div>
+        <p class="quelle">Quelle: ICT-Berufsbildung Schweiz, Modulbaukasten, Fachrichtung Applikationsentwicklung.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer"></div>
+  <script src="js/daten.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
